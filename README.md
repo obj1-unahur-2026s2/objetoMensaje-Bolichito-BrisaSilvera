@@ -78,51 +78,51 @@ Agregar al modelo estos objetos:
 
 #### **Objetos**
 *_Personas_*
-- estefania
-- juan
-- luisa
-- rosa
+-- estefania
+-- juan
+-- luisa
+-- rosa
 
 *_Colores_*
-- celeste
-- naranja
-- pardo
-- rojo
-- verde
+-- celeste
+-- naranja
+-- pardo
+-- rojo
+-- verde
 
 *_Materiales_*
-- cobre
-- cuero
-- lino
-- madera
-- vidrio
+-- cobre
+-- cuero
+-- lino
+-- madera
+-- vidrio
 
 *_Cosas_*
-- arito
-- banquito
-- biblioteca
+-- arito
+-- banquito
+-- biblioteca
 - bolichito
-- cajita
-- munieco
+-- cajita
+-- munieco
 - pelota
-- placa
-- remera
+--- placa
+-- remera
 
 #### **Mensajes**
-- color
-- cambiarColor
-- cambiarPeso
+-- color
+-- cambiarColor
+-- cambiarPeso
 - esBrillante
-- esDeColorFuerte
-- esDeMaterialQueBrilla
+-- esDeColorFuerte
+-- esDeMaterialQueBrilla
 - esMonocromatico
 - estaEquilibrado
 - guardarAdentro
-- leGusta
-- material
+-- leGusta
+-- material
 - objetoEnMostrador
 - objetoEnVidriera
-- peso
+-- peso
 - puedeMejorar
 - puedeOfrecerleAlgoA
 - ponerEnMostrador

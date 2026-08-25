@@ -109,14 +109,14 @@ object bibloteca {
   method esDeMaterialQueBrilla() = self.material().esDeMaterialQueBrilla()
 }
 
-object muñeco {
+object munieco {
   var peso= 0
   //consulta el peso
   method peso() {
     return peso
   }
   //cambio el peso por el que le paso --> seria muñeco.peso() y muñeco.peso(100)
- method peso(nuevoPeso) {
+ method cambiarPeso(nuevoPeso) {
   peso= nuevoPeso
  }
   method color() = celeste
@@ -132,13 +132,13 @@ object placa {
   method peso() {
     return peso
   }
- method peso(nuevoPeso) {
+ method cambiarPeso(nuevoPeso) {
   peso= nuevoPeso
  }
  method color() {
   return color
  }
-  method color(nuevocolor) {
+  method cambiarColor(nuevocolor) {
     color= nuevocolor
   }
   method material() = vidrio
@@ -146,3 +146,53 @@ object placa {
   method esDeMaterialQueBrilla() = self.material().esDeMaterialQueBrilla()
 }
 
+object arito {
+  method peso() = 180
+  method color() = celeste
+  method material() = cobre
+  method esDeColorFuerte() = self.color().esDeColorFuerte()
+  method esDeMaterialQueBrilla() = self.material().esDeMaterialQueBrilla()
+}
+
+
+object banquito {
+  var color= naranja 
+
+ method peso() = 1700
+
+ method color() {
+  return color
+ }
+
+  method cambiarColor(nuevocolor) {
+    color= nuevocolor
+  }
+
+  method material() = madera
+  method esDeColorFuerte() = self.color().esDeColorFuerte()
+  method esDeMaterialQueBrilla() = self.material().esDeMaterialQueBrilla()
+}
+
+
+//guardarAdentro
+
+object cajita {
+  var objetoAdentro = remera
+
+  method objetoAdentro() {
+    return objetoAdentro 
+  }
+
+  method objetoAdentro(nuevoObjeto) {
+    objetoAdentro = nuevoObjeto
+  }
+
+  method peso() {
+    return 400 + objetoAdentro.peso()
+  }
+
+  method color() = rojo
+  method material() = cobre
+  method esDeColorFuerte() = self.color().esDeColorFuerte()
+  method esDeMaterialQueBrilla() = self.material().esDeMaterialQueBrilla()
+}
