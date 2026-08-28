@@ -1,4 +1,4 @@
-import wollok.mirror.*
+
 object rojo {
   method esDeColorFuerte() {
     return true   
@@ -110,12 +110,12 @@ object bibloteca {
 }
 
 object munieco {
-  var peso= 0
+  var peso= 100
   //consulta el peso
   method peso() {
     return peso
   }
-  //cambio el peso por el que le paso --> seria muñeco.peso() y muñeco.peso(100)
+  //cambio el peso por el que le paso --> seria muñeco.peso() y muñeco.peso(200)
  method cambiarPeso(nuevoPeso) {
   peso= nuevoPeso
  }
@@ -160,9 +160,7 @@ object banquito {
 
  method peso() = 1700
 
- method color() {
-  return color
- }
+ method color() = color
 
   method cambiarColor(nuevocolor) {
     color= nuevocolor
@@ -179,16 +177,14 @@ object banquito {
 object cajita {
   var objetoAdentro = remera
 
-  method objetoAdentro() {
-    return objetoAdentro 
-  }
+  method objetoAdentro() = objetoAdentro 
 
-  method objetoAdentro(nuevoObjeto) {
+  method guardarAdentro(nuevoObjeto) {
     objetoAdentro = nuevoObjeto
   }
 
   method peso() {
-    return 400 + objetoAdentro.peso()
+    return 400 + self.objetoAdentro().peso() //sin self tambien funcionaria
   }
 
   method color() = rojo
